@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: linear-gradient(87, 17, 239, 0.658);
+    background-color: #043A41;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 178px;
+    height: 60px;
+    width: 100%;
+}
+
+
+.header-logo {
+    width: 50px;
+    height: 50px;
+    display: flex;
+}
+
+.header-logo a {
+    cursor: pointer;
+    width: 50px; 
+    height: 50px;
+}
+
+.header-num {
+    display: flex;
+    gap: 30px;
+}
+
+.header-num img {
+    display: flex;
+    width: auto;
+    height: 25px;
+}
+
+.header-num-text a {
+    color: white;
+    cursor: pointer;
+}
+
+.header-num p {
+    color: white;
+}
+
+.main-section {
+    display: flex;
+    padding: 100px 150px;
+    gap: 80px;
+}
+
+.main-section-text-p1 {
+    color: grey;
+}
+
+.main-section-text-h1 {
+    font-style: 45px;
+    color: white;
+    margin-top: 30px;
+}
+
+.main-section-text-p2 {
+    color: white;
+    margin-top: 30px;
+}
+
+.main-section-text-img {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.mst-text-span {
+    color: white;
+}
+
+.mst-text-span2 {
+    color: #00E0FF;
+}
+
+.main-section-text-btn button {
+    border: none;
+    border-radius: 5px;
+    margin-top: 50px;
+    padding: 15px;
+    background: linear-gradient(180deg, rgba(3, 225, 255, 0.66) 0%, #13CDC2 100%);
+    cursor: pointer;
+    color: white;
+    font-family: cursive;
+}
+
+.main-section-img img {
+    width: auto;
+    height: 500px;
+}
+
+/* <!-- Reasons-section --> */
+
+.reasons {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 178px;
+    color: white;
+}
+
+.reasons-text-span {
+    color: #00E0FF;
+}
+
+.reasons-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.reasons-cart {
+    border-radius: 10px;
+    border: 2px solid #00E0FF;
+    padding: 50px;
+}
+
+.reasons-cards2 {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.reasons-card {
+    border: 2px solid #00E0FF;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.ai {
+    display: flex;
+    gap: 100px;
+    padding: 50px 178px;
+    color: white;
+    align-items: center;
+}
+
+.ai-text-span {
+    color: #00E0FF;
+}
+
+.ai-text-container {
+    margin-top: 50px;
+    color: white;
+}
+
+.ai-text-cart {
+    border-radius: 5px;
+    border: 2px solid #00E0FF;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.ai-text-btn button {
+    background: linear-gradient(180deg, rgba(3, 225, 255, 0.66) 0%, #13CDC2 100%);
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.ai-img img {
+    width: auto;
+    height: 400px;
+
+}
+
+
+.auto-course {
+    display: flex;
+    gap: 100px;
+    padding: 100px 178px;
+    align-items: center;
+    color: white;
+}
+
+.auto-course-h1 {
+    margin-bottom: 50px;
+}
+
+.school {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding: 100px 178px;
+    color: white;
+    align-items: center;
+}
+
+.school-top {
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.school-top-btn {
+    background-color: #043A41;
+    border: 2px solid #00E0FF;
+    color: #00E0FF;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.school-container {
+    display: flex;
+    gap: 20px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 178px;
+    color: white;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 500px;
+}
+
+.footer-img img {
+    width: auto;
+    height: 70px;
+}
+
+.footer-text {
+    display: flex;
+    gap: 20px;
+    color: white;
+    padding: 20px;
+}
+
+.footer-text-num a {
+    color: white;
+    cursor: pointer;
+}
+
+.footer-text-email a {
+    cursor: pointer;
+    color: white;
+}
+
+.footer-last-text {
+    margin-top: 50px;
+}

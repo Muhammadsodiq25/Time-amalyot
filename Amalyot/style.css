@@ -1,0 +1,65 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+    background-color: green;
+}
+
+nav h1 {
+    color: white;
+    font-family: 'Courier New', Courier, ;
+    font-size: 25px;
+}
+
+.cart {
+    width: 400px;
+    height: 400px;
+    border-radius: 4px;
+    background: green;
+    cursor: pointer;
+    transition: 1s;
+    margin: 100px auto;
+}
+
+
+.right-nav {
+    font-family: 'Courier New', Courier,;
+    display: flex;
+    color: white;
+    gap: 50px;
+    font-size: 20px;
+}
+
+#menu {
+    display: none;
+}
+
+@media(max-width:758px) {
+    nav {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    .right-nav{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        transition: 0.47s;
+        background: green;
+        right: -20%;
+    }
+}

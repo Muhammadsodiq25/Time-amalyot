@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List amalyot</title>
+
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        background-color: darkorchid;
+      }
+
+      .box {
+        padding: 50px 100px;
+        margin-top: 100px;
+        background-color: blue;
+        align-items: center;
+        text-align: center;
+        border-radius: 25px;
+      }
+
+      #main-emoji {
+        font-size: 45px;
+        margin-bottom: 30px;
+      }
+
+      #question {
+        color: white;
+        font-weight: 700;
+        font-family: cursive;
+      }
+
+      .selections {
+        display: flex;
+        gap: 20px;
+      }
+
+      #sad {
+        border: none;
+        background-color: blue;
+        padding: 20px;
+        font-size: 35px;
+        cursor: pointer;
+      }
+
+      #angry {
+        border: none;
+        background-color: blue;
+        padding: 20px;
+        font-size: 35px;
+        cursor: pointer;
+      }
+
+      #happy {
+        border: none;
+        background-color: blue;
+        padding: 20px;
+        font-size: 35px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h1 id="main-emoji">🤔</h1>
+
+      <p id="question">Bugungi kayfiyatingiz qanday?</p>
+      <section class="selections">
+        <button id="sad">😔</button>
+        <button id="angry">🤬</button>
+        <button id="happy">😁</button>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

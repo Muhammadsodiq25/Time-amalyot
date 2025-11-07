@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM homework</title>
+    <style>
+      #rectangle {
+        display: flex;
+        gap: 50px;
+        flex-wrap: wrap;
+      }
+
+      #circle {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 50px;
+      }
+
+      #triangle {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 70px;  
+      }
+      .div1 {
+        width: 200px;
+        height: 200px;
+        background-color: blue;
+        margin-bottom: 50px;
+        cursor: pointer;
+        border: none;
+      }
+      .div2 {
+        width: 200px;
+        height: 200px;
+        background-color: yellow;
+        border-radius: 500px;
+        cursor: pointer;
+        margin-bottom: 50px;
+      }
+      .div3 {
+        width: 0;
+        height: 0;
+        border-left: 100px solid transparent;
+        border-right: 125px solid transparent;
+        border-bottom: 150px solid red;
+        cursor: pointer;
+      }
+      #collection {
+        margin-top: 150px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="rectangle">
+      <div onclick="div1Function()" class="div1" id="div1"></div>
+    </div>
+
+    <div id="circle">
+      <div onclick="div2Function()" class="div2" id="div2"></div>
+    </div>
+
+    <div id="triangle">
+      <div onclick="div3Function()" class="div3" id="div3"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

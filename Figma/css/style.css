@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+/* header */
+header {
+    width: 100%;
+    height: 60px;
+    background-color: dodgerblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 191px;
+}
+
+.header_logo {
+    font-size: 25px;
+    font-family: cursive;
+    color: white;
+
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.links {
+    color: white;
+    font-family: cursive;
+}
+
+/* hero section */
+.hero {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 192px;
+    background-color: dodgerblue;
+}
+
+.hero_text {
+    width: 445px;
+}
+
+
+.hero_text_title {
+    font-family: cursive;
+    font-style: 48px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.hero_text_paragraf {
+    color: white;
+    font-style: 21px;
+    font-family: cursive;
+    font-weight: 300;
+    margin-bottom: 45px;
+}
+
+.hero_text_btn {
+    width: 200px;
+    height: 60px;
+    border: none;
+    border-radius: 55px;
+    font-family: cursive;
+    font-style: 18px;
+    font-weight: 700;
+    color: dodgerblue;
+    cursor: pointer;
+}
+
+.hero_img img {
+    width: 500px;
+}
